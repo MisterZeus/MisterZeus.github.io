@@ -1,0 +1,14 @@
+# robots.txt for greeky.org
+# Crawlers only read robots.txt at the root of a host, so this file
+# covers every site served under greeky.org, including the project pages.
+
+User-agent: *
+Allow: /
+
+# Test pages and copies of published specifications: not useful in search results.
+Disallow: /Oggrok/tests/
+Disallow: /Oggrok/tests.html
+Disallow: /Oggrok/RFCs/
+Disallow: /choir-practice-helper/tests/
+
+Sitemap: https://greeky.org/sitemap.xml
