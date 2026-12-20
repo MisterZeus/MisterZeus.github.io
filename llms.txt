@@ -1,0 +1,13 @@
+# Greeky
+
+> Greeky's personal site at greeky.org: small, free web tools that run entirely in the browser, with no sign-up and no uploads.
+
+## Tools
+
+- [Oggrok](https://greeky.org/Oggrok/): An in-browser analyser for Ogg files (Opus, Vorbis, FLAC, Theora and Speex). Shows the file's structure tree, a linked hex dump and decoded header fields. Files are never uploaded. Details: https://greeky.org/Oggrok/llms.txt
+- [Choir Practice Helper](https://greeky.org/choir-practice-helper/): A free voice mixer for choir singers. Practise your part with adjustable volume, stereo panning, speed and looping for each voice. Details: https://greeky.org/choir-practice-helper/llms.txt
+- [Percentage Calculator](https://greeky.org/percentage-calculator/): A fast, lightweight, accessible percentage calculator that works out percentages in several ways, and percentage change. Details: https://greeky.org/percentage-calculator/llms.txt
+
+## Source code
+
+- [GitHub: MisterZeus](https://github.com/MisterZeus): Source for all of the tools above.
