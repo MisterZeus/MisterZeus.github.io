@@ -7,6 +7,7 @@
 - [Oggrok](https://greeky.org/Oggrok/): An in-browser analyser for Ogg files (Opus, Vorbis, FLAC, Theora and Speex). Shows the file's structure tree, a linked hex dump and decoded header fields. Files are never uploaded. Details: https://greeky.org/Oggrok/llms.txt
 - [Choir Practice Helper](https://greeky.org/choir-practice-helper/): A free voice mixer for choir singers. Practise your part with adjustable volume, stereo panning, speed and looping for each voice. Details: https://greeky.org/choir-practice-helper/llms.txt
 - [Percentage Calculator](https://greeky.org/percentage-calculator/): A fast, lightweight, accessible percentage calculator that works out percentages in several ways, and percentage change. Details: https://greeky.org/percentage-calculator/llms.txt
+- [Colour Dots](https://greeky.org/colour-dots/): An interactive, scrollable page that teaches colour mixing with grids of coloured dots: halftones, optical mixing, RGB light, CMYK ink, hexagonal grids, moiré, screen angles and see-through dots, with a playground and shareable links.
 
 ## Source code
 
