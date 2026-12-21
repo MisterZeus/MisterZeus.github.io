@@ -1,0 +1,9 @@
+/* Screenshots of the projects. The page is otherwise left to the browser's
+   default styles; this only keeps the pictures inside narrow screens. */
+.shot {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.5rem 0 1.5rem;
+  border: 1px solid #ccc;
+}
