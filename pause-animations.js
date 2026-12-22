@@ -1,0 +1,31 @@
+// Adds a "Pause animations" button above the project previews. The looping GIFs never stop
+// on their own, so people who find movement distracting need a way to stop them
+// (WCAG 2.2.2). Each GIF sits in a <picture> whose <source> is its still image, shown when
+// the reader asks for reduced motion. Pausing makes that <source> always apply.
+
+(() => {
+  const REDUCED = '(prefers-reduced-motion: reduce)';
+  const stills = [...document.querySelectorAll('picture > source')].filter(s => s.media === REDUCED);
+  const heading = document.getElementById('my-stuff');
+  if (!stills.length || !heading) return;
+
+  const button = document.createElement('button');
+  button.type = 'button';
+  let paused = false;
+
+  function show() {
+    for (const s of stills) s.media = paused ? 'all' : REDUCED;
+    button.textContent = paused ? 'Play animations' : 'Pause animations';
+  }
+
+  button.addEventListener('click', () => { paused = !paused; show(); });
+
+  // With reduced motion the stills already show, so there is nothing to pause.
+  const reduced = matchMedia(REDUCED);
+  const update = () => { button.hidden = reduced.matches; };
+  reduced.addEventListener('change', update);
+
+  show();
+  update();
+  heading.after(button);
+})();
