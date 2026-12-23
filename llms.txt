@@ -8,7 +8,7 @@
 - [Choir Practice Helper](https://greeky.org/choir-practice-helper/): A free voice mixer for choir singers. Practise your part with adjustable volume, stereo panning, speed and looping for each voice. Details: https://greeky.org/choir-practice-helper/llms.txt
 - [Percentage Calculator](https://greeky.org/percentage-calculator/): A fast, lightweight, accessible percentage calculator that works out percentages in several ways, and percentage change. Details: https://greeky.org/percentage-calculator/llms.txt
 - [Colour Dots](https://greeky.org/colour-dots/): An interactive, scrollable page that teaches colour mixing with grids of coloured dots: halftones, optical mixing, RGB light, CMYK ink, hexagonal grids, moiré, screen angles and see-through dots, with a playground and shareable links. Details: https://greeky.org/colour-dots/llms.txt
-- [Helpful Noise](https://greeky.org/helpful-noise/): An interactive, scrollable page that teaches dithering: how a little noise rescues detail that rounding destroys. Covers banding, photos, Bayer grids, halftone dots, error diffusion, blue noise, colour palettes, dither over time and JPEGs, with a playground and shareable links. Details: https://greeky.org/helpful-noise/llms.txt
+- [Helpful Noise](https://greeky.org/helpful-noise/): An interactive, scrollable page that teaches dithering: how a little noise rescues detail that rounding destroys. Covers banding, photos, Bayer grids, halftone dots, error diffusion, blue noise, colour palettes, dither over time, JPEGs, sound, noise shaping, a blind listening test, and dither in sensors and machines, with a playground and shareable links. Details: https://greeky.org/helpful-noise/llms.txt
 
 ## Source code
 
