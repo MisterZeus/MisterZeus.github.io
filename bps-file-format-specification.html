@@ -27,6 +27,11 @@ line-height: 1.2;
 hr {
 height: 1px;
 }
+
+/* Long code lines scroll by themselves, so the page fits a phone. */
+pre {
+overflow-x: auto;
+}
 </style>
 	<script data-goatcounter="https://greeky.goatcounter.com/count" async
 		src="https://gc.zgo.at/count.v5.js"
@@ -38,7 +43,7 @@ height: 1px;
 	<p>
 		<em>by byuu. Public domain.</em> https://byuu.org/</p>
 	<p>BPS patches encode the differences between two files.</p>
-	<pre>
+	<pre tabindex="0">
 <code>string &quot;BPS1&quot;
 number source-size
 number target-size
@@ -94,7 +99,7 @@ uint32 patch-checksum</code>
 	<p>
 		<strong>Encoding</strong>
 	</p>
-	<pre>
+	<pre tabindex="0">
 <code>void encode(uint64 data) {
   while(true) {
     uint8 x = data &amp; 0x7f;
@@ -111,7 +116,7 @@ uint32 patch-checksum</code>
 	<p>
 		<strong>Decoding</strong>
 	</p>
-	<pre>
+	<pre tabindex="0">
 <code>uint64 decode() {
   uint64 data = 0, shift = 1;
   while(true) {
@@ -169,7 +174,7 @@ uint32 patch-checksum</code>
 		<p>Commands repeat until the end of the patch.
 			This can be detected by testing the patch read location, and stopping when offset() &gt;= size() - 12.
 			Where 12 is the number of bytes in the patch footer.</p>
-		<pre>
+		<pre tabindex="0">
 <code>void action() {
   uint64 data = decode();
   uint64 command = data &amp; 3;
@@ -184,7 +189,7 @@ uint32 patch-checksum</code>
 			and is mainly intended to allow for linear-based patchers.
 			However, at times it can be useful even in delta patches
 			when data is the same in both source and target files at the same location.</p>
-		<pre>
+		<pre tabindex="0">
 <code>void sourceRead() {
   while(length--) {
     target[outputOffset] = source[outputOffset];
@@ -197,7 +202,7 @@ uint32 patch-checksum</code>
 			This command can store said data so that it can be written to the target file.
 			This time, the actual data is not available to the patch applier,
 			so it is stored directly inside the patch.</p>
-		<pre>
+		<pre tabindex="0">
 <code>void targetRead() {
   while(length--) {
     target[outputOffset++] = read();
@@ -208,7 +213,7 @@ uint32 patch-checksum</code>
 		<p>This command treats the entire source file as a dictionary, similarly to LZ compression.
 			An offset is supplied to seek the sourceRelativeOffset to the desired location,
 			and then data is copied from said offset to the target file.</p>
-		<pre>
+		<pre tabindex="0">
 <code>void sourceCopy() {
   uint64 data = decode();
   sourceRelativeOffset += (data &amp; 1 ? -1 : +1) * (data &gt;&gt; 1);
@@ -226,7 +231,7 @@ uint32 patch-checksum</code>
 			We can use TargetRead to write a single 0x00.
 			Now we can use TargetCopy to point at this byte, and set the length to 16MB-1.
 			The effect will be that the target output size grows as the command runs, thus repeating the data.</p>
-		<pre>
+		<pre tabindex="0">
 <code>void targetCopy() {
   uint64 data = decode();
   targetRelativeOffset += (data &amp; 1 ? -1 : +1) * (data &gt;&gt; 1);
