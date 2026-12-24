@@ -1,4 +1,4 @@
-// Adds a "Pause animations" button above the project previews. The looping GIFs never stop
+// Adds a "Pause animations" button beside the first heading. The looping GIFs never stop
 // on their own, so people who find movement distracting need a way to stop them
 // (WCAG 2.2.2). Each GIF sits in a <picture> whose <source> is its still image, shown when
 // the reader asks for reduced motion. Pausing makes that <source> always apply.
@@ -6,7 +6,7 @@
 (() => {
   const REDUCED = '(prefers-reduced-motion: reduce)';
   const stills = [...document.querySelectorAll('picture > source')].filter(s => s.media === REDUCED);
-  const heading = document.getElementById('my-stuff');
+  const heading = document.getElementById('guides');
   if (!stills.length || !heading) return;
 
   const button = document.createElement('button');

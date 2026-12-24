@@ -7,16 +7,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Greeky</title>
     <meta name="description"
-      content="A page about Greeky and what he gets up to.">
+      content="Small, free tools and interactive guides that run in the browser, made by Greeky.">
     <link rel="canonical" href="https://greeky.org/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://greeky.org/">
     <meta property="og:title" content="Greeky">
-    <meta property="og:description" content="Small, free web tools that run in the browser: Choir Practice Helper, Oggrok, Percentage Calculator, Colour Dots and Helpful Noise.">
-    <meta property="og:image" content="https://greeky.org/images/oggrok.png">
-    <meta property="og:image:width" content="1100">
-    <meta property="og:image:height" content="680">
-    <meta property="og:image:alt" content="Oggrok showing the structure and bytes of an Opus file">
+    <meta property="og:description" content="Small, free tools and interactive guides that run in the browser: Sound, Squeezed, Helpful Noise, Colour Dots, Oggrok, Choir Practice Helper and Percentage Calculator.">
+    <meta property="og:image" content="https://greeky.org/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="G(r)eeky, in white on blue above a Greek key pattern made of square pixels">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -41,95 +41,145 @@
   </head>
 
   <body>
-    <header>
-      <h1>G(r)eeky</h1>
+    <header class="band">
+      <div class="band-text">
+        <h1>G(r)eeky</h1>
+        <p>Small, free tools and interactive guides. They all run in your browser, and your files stay on your device.</p>
+      </div>
+      <div class="key"></div>
     </header>
     <main>
-      <section aria-labelledby="my-stuff">
-        <h2 id="my-stuff">My stuff</h2>
-        <p>
-          <a href="/choir-practice-helper/">
-            Choir Practice Helper</a>, a page that loads choir voice tracks
-          and allows you to adjust the volume and <abbr
-            title="Left / Right balance">pan</abbr> of each voice independently.
-        </p>
-        <a href="/choir-practice-helper/"><img class="shot" src="/images/choir-practice-helper.png"
-            width="330" height="498"
-            alt="Choir Practice Helper playing a song: playback buttons, then a mute button, volume slider and hero button for each of four voices, with the alto at full volume and the others turned down"></a>
-        <p>
-          <a href="/Oggrok/">Oggrok</a>, an Ogg file analyser that can display the
-          structure of Ogg files, and the contents of Ogg pages and packets.
-        </p>
-        <a href="/Oggrok/"><img class="shot" src="/images/oggrok.png"
-            width="660" height="408" loading="lazy"
-            alt="Oggrok with an Opus file open: the file list and structure tree on the left, a hex dump in the middle, and the file's summary on the right"></a>
-        <p>
-          <a href="/percentage-calculator/">Percentage Calculator</a>, a fast,
-          lightweight calculator for percentages and percentage change.
-        </p>
-        <a href="/percentage-calculator/"><picture>
+      <section aria-labelledby="guides">
+        <div class="top">
+          <h2 id="guides">Interactive guides</h2>
+        </div>
+        <div class="guides">
+          <article class="project sound">
+            <h3><a href="/sound-squeezed/">Sound, Squeezed</a></h3>
+            <p>
+              Follow a sound through
+              <abbr title="The free sound format behind most video calls, built into every modern browser">Opus</abbr>,
+              one step at a time: from a raw wave to a tiny packet and back. It runs the real
+              thing, so you can hear what each step does, on music, a voice or a sound of your own.
+            </p>
+            <a href="/sound-squeezed/"><picture>
             <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/percentage-calculator-still.png">
-            <img class="shot" src="/images/percentage-calculator.gif"
-              width="390" height="246" loading="lazy"
-              alt="Animation: typing numbers into the Percentage Calculator fills in every question's answer, including a percentage change">
+              srcset="/images/sound-squeezed-still.png">
+            <img class="shot" src="/images/sound-squeezed.gif"
+              width="332" height="399" loading="lazy"
+              alt="Animation: as the bitrate slides down, a blue wave loses the fine wiggles of the grey original behind it, and the bar showing its size shrinks to almost nothing">
           </picture></a>
-        <p>
-          <a href="/colour-dots/">Colour Dots</a>, an interactive page about
-          colour mixing: drag sliders to grow and shrink grids of coloured dots,
-          and see how they blend into new colours, from halftones to <abbr
-            title="Red, green and blue">RGB</abbr> light and <abbr
-            title="Cyan, magenta, yellow and black">CMYK</abbr> ink.
-        </p>
-        <a href="/colour-dots/"><picture>
-            <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/colour-dots-still.png">
-            <img class="shot" src="/images/colour-dots.gif"
-              width="332" height="364" loading="lazy"
-              alt="Animation: red, green and blue dots on black grow and shrink as their size sliders move">
-          </picture></a>
-        <p>
-          <a href="/helpful-noise/">Helpful Noise</a>, an interactive page about
-          <abbr title="Adding noise on purpose before rounding, so that detail survives as an average">dithering</abbr>:
-          how a little noise rescues detail that rounding destroys, from a single
-          grey to photos, colour palettes and <abbr
-            title="The usual format for photos, named after the Joint Photographic Experts Group">JPEG</abbr>s.
-          Then hear it work on sound, take a blind listening test, and see it
-          help a thermometer, a laser gyroscope and sticky gears.
-        </p>
-        <a href="/helpful-noise/"><picture>
+          </article>
+          <article class="project noise">
+            <h3><a href="/helpful-noise/">Helpful Noise</a></h3>
+            <p>
+              How a little noise rescues detail that rounding destroys, which is called
+              <abbr title="Adding noise on purpose before rounding, so that detail survives as an average">dithering</abbr>.
+              Try it on photos and sound, take a blind listening test, and see it help a
+              thermometer, a laser gyroscope and sticky gears.
+            </p>
+            <a href="/helpful-noise/"><picture>
             <source media="(prefers-reduced-motion: reduce)"
               srcset="/images/helpful-noise-still.png">
             <img class="shot" src="/images/helpful-noise.gif"
               width="332" height="248" loading="lazy"
               alt="Animation: a divider slides across a photo of a fox in pure black and white. On one side it is harsh blotches; on the other, fine dots bring back the fur and shading">
           </picture></a>
+          </article>
+          <article class="project dots">
+            <h3><a href="/colour-dots/">Colour Dots</a></h3>
+            <p>
+              Drag sliders to grow and shrink grids of coloured dots, and see how they blend
+              into new colours, from halftones to
+              <abbr title="Red, green and blue">RGB</abbr> light and
+              <abbr title="Cyan, magenta, yellow and black">CMYK</abbr> ink.
+            </p>
+            <a href="/colour-dots/"><picture>
+            <source media="(prefers-reduced-motion: reduce)"
+              srcset="/images/colour-dots-still.png">
+            <img class="shot" src="/images/colour-dots.gif"
+              width="332" height="364" loading="lazy"
+              alt="Animation: red, green and blue dots on black grow and shrink as their size sliders move">
+          </picture></a>
+          </article>
+        </div>
+      </section>
+      <section aria-labelledby="tools">
+        <div class="top">
+          <h2 id="tools">Tools</h2>
+        </div>
+        <div class="tools">
+          <article class="project ">
+            <h3><a href="/Oggrok/">Oggrok</a></h3>
+            <p>
+              Opens up Ogg sound files, such as Opus and Vorbis, to show how they're
+              built: their structure, their pages and packets, and every byte.
+            </p>
+            <a href="/Oggrok/"><img class="shot" src="/images/oggrok.png"
+            width="660" height="408" loading="lazy"
+            alt="Oggrok with an Opus file open: the file list and structure tree on the left, a hex dump in the middle, and the file's summary on the right"></a>
+          </article>
+          <article class="project choir">
+            <h3><a href="/choir-practice-helper/">Choir Practice Helper</a></h3>
+            <p>
+              Loads a recording of each voice in a choir piece, and lets you set the volume and
+              <abbr title="Left / Right balance">pan</abbr> of each one, so you can practise your part.
+            </p>
+            <a href="/choir-practice-helper/"><img class="shot" src="/images/choir-practice-helper.png"
+            width="330" height="498"
+            alt="Choir Practice Helper playing a song: playback buttons, then a mute button, volume slider and hero button for each of four voices, with the alto at full volume and the others turned down"></a>
+          </article>
+          <article class="project ">
+            <h3><a href="/percentage-calculator/">Percentage Calculator</a></h3>
+            <p>
+              A fast, lightweight calculator for percentages and percentage change.
+            </p>
+            <a href="/percentage-calculator/"><picture>
+            <source media="(prefers-reduced-motion: reduce)"
+              srcset="/images/percentage-calculator-still.png">
+            <img class="shot" src="/images/percentage-calculator.gif"
+              width="390" height="246" loading="lazy"
+              alt="Animation: typing numbers into the Percentage Calculator fills in every question's answer, including a percentage change">
+          </picture></a>
+          </article>
+        </div>
       </section>
       <section aria-labelledby="mirrors">
-        <h2 id="mirrors">Mirrors of other people's good work</h2>
-        <p>
-          <a href="bps-file-format-specification.html">BPS File Format
-            Specification</a>
-          (by <a href="https://en.wikipedia.org/wiki/Near_(programmer)">byuu</a>),
-          a specification of the BPS patch file format.
-        </p>
-        <p>
-          <a href="/sqltoerdiagram/">SQL to ER Diagram</a>, a page that can generate
-          ER diagrams from SQL schemas.
-        </p>
-        <p>
-          <a href="/StatisticsParser/">Statistics Parser</a>: Sometimes reading SQL
-          Server output from Statistics IO and Statistics Time can be a total drag.
-          This page will help with that. Just paste in the output of Statistics IO
-          and/or Statistics Time and press Parse. Your output will be formatted and
-          totalled. Enjoy.
-        </p>
-        <p>
-          <a href="/webgraphviz/">WebGraphviz</a>, a page that turns <a
-            href="https://graphviz.org/">Graphviz</a> source (DOT) into SVG graphs.
-        </p>
+        <div class="top">
+          <h2 id="mirrors">Mirrors of other people's good work</h2>
+        </div>
+        <div class="mirrors">
+          <div>
+            <h3><a href="/bps-file-format-specification.html">BPS File Format Specification</a></h3>
+            <p>
+              A specification of the BPS patch file format, by
+              <a href="https://en.wikipedia.org/wiki/Near_(programmer)">byuu</a>.
+            </p>
+          </div>
+          <div>
+            <h3><a href="/sqltoerdiagram/">SQL to ER Diagram</a></h3>
+            <p>Generates ER diagrams from SQL schemas.</p>
+          </div>
+          <div>
+            <h3><a href="/StatisticsParser/">Statistics Parser</a></h3>
+            <p>
+              Makes SQL Server's Statistics IO and Statistics Time output easy to
+              read. Paste it in, press Parse, and it's formatted and totalled.
+            </p>
+          </div>
+          <div>
+            <h3><a href="/webgraphviz/">WebGraphviz</a></h3>
+            <p>
+              Turns <a href="https://graphviz.org/">Graphviz</a> source (DOT) into
+              SVG graphs.
+            </p>
+          </div>
+        </div>
       </section>
     </main>
+    <footer>
+      The source code for everything here is <a href="https://github.com/MisterZeus">on GitHub</a>.
+    </footer>
   </body>
 
 </html>

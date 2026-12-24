@@ -1,12 +1,90 @@
-/* Screenshots of the projects. The page is otherwise left to the browser's
-   default styles; this only keeps the pictures inside narrow screens. */
-.shot {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  margin: 0.5rem 0 1.5rem;
-  border: 1px solid #ccc;
+/* The same paper, ink and dark mode as the project pages, in the blue of the site's icon. */
+:root {
+  --bg: #fbfaf7;
+  --fg: #1d1d1f;
+  --muted: #6b6b70;
+  --line: #e2e0da;            /* decorative dividers only */
+  --control-border: #86858b;  /* outlines of controls: 3.5:1 on --bg */
+  --link: #0d5eaf;            /* 6.3:1 on --bg */
+  --band: #0d5eaf;            /* behind the header; white on it is 6.5:1 */
+  /* Each guide's name is in its own page's colour. */
+  --sound: #2259b5;
+  --noise: #0f766e;
+  --dots: #c1121f;
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--fg);
+  background: var(--bg);
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141416;
+    --fg: #ececf0;
+    --muted: #9a9aa2;
+    --line: #2c2c31;
+    --control-border: #6c6c75;
+    --link: #7db8f5;
+    --band: #0b4f94;
+    --sound: #82b1f7;
+    --noise: #2dd4bf;
+    --dots: #ff6b78;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.55; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+
+/* --- header --- */
+.band { color: #fff; background: var(--band); }
+.band-text, main, footer { max-width: 72rem; margin: 0 auto; padding-inline: 1.25rem; }
+.band-text { padding-block: clamp(2.5rem, 7vw, 4.5rem) clamp(1.5rem, 4vw, 2.5rem); }
+h1 { margin: 0; font-size: clamp(3.4rem, 15.5vw, 9rem); font-weight: 800; letter-spacing: -0.045em; line-height: 0.95; }
+.band p { max-width: 34rem; margin: 1.25rem 0 0; font-size: 1.15rem; }
+/* The key is drawn once, from left to right, as the page opens. */
+.key { height: 42px; background: url(/greek-key.svg) repeat-x; margin-bottom: 0; }
+.band::after { content: ""; display: block; height: 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  .key { animation: draw 1.6s steps(40) both; }
+  @keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+}
+
+/* --- projects --- */
+main > section { padding-top: clamp(2.5rem, 6vw, 4rem); }
+h2 { margin: 0; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; margin-bottom: 1.5rem; }
+.top button {
+  padding: 0.35rem 0.9rem; font: inherit; font-size: 0.85rem; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--control-border); border-radius: 999px; cursor: pointer;
+}
+.project p { max-width: 38rem; margin: 0.4rem 0 1rem; }
+.shot { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+.sound h3 a { color: var(--sound); }
+.noise h3 a { color: var(--noise); }
+.dots h3 a { color: var(--dots); }
+
+.guides, .tools { display: grid; gap: 3rem 2.5rem; }
+@media (min-width: 60rem) {
+  /* Names, words and pictures each line up across the three. */
+  .guides { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, auto); row-gap: 0; }
+  .guides .project { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-items: start; }
+}
+@media (min-width: 48rem) {
+  /* The mixer is tall and Oggrok is wide, so they sit side by side with the calculator under Oggrok. */
+  .tools { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .choir { grid-column: 2; grid-row: 1 / span 2; }
+}
+
+/* --- other people's work --- */
+.mirrors { display: grid; gap: 1.5rem 2.5rem; }
+.mirrors p { margin: 0.25rem 0 0; }
+.mirrors h3 { font-size: 1.1rem; }
+@media (min-width: 48rem) { .mirrors { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+footer { margin-top: 4rem; padding-block: 1.5rem 2.5rem; color: var(--muted); }
 
 /* Explained terms: dotted underline, help cursor. */
 abbr[title] {
@@ -17,7 +95,7 @@ abbr[title] {
 }
 
 abbr[tabindex]:focus-visible {
-  outline: 2px solid #005fcc;
+  outline: 2px solid var(--link);
   outline-offset: 2px;
 }
 
