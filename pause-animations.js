@@ -1,6 +1,6 @@
-// Adds a "Pause animations" button beside the first heading. The looping GIFs never stop
+// Adds a "Pause animations" button beside the first heading. The looping previews never stop
 // on their own, so people who find movement distracting need a way to stop them
-// (WCAG 2.2.2). Each GIF sits in a <picture> whose <source> is its still image, shown when
+// (WCAG 2.2.2). Each one sits in a <picture> whose <source> is its still image, shown when
 // the reader asks for reduced motion. Pausing makes that <source> always apply.
 
 (() => {
