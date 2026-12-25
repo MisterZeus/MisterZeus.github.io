@@ -77,9 +77,11 @@ h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
   .guides .project:nth-child(n + 3) { margin-top: 3rem; }
 }
 @media (min-width: 48rem) {
-  /* The mixer is tall and Oggrok is wide, so they sit side by side with the calculator under Oggrok. */
-  .tools { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  /* The mixer is tall and Oggrok is wide, so they sit side by side, each with a calculator below. */
+  .tools { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .choir { grid-column: 2; grid-row: 1 / span 2; }
+  .percent { grid-column: 1; grid-row: 2 / span 2; }
+  .btu { grid-column: 2; grid-row: 3; }
 }
 
 /* --- other people's work --- */
