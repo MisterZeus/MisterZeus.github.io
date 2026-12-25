@@ -8,6 +8,7 @@
   --link: #0d5eaf;            /* 6.3:1 on --bg */
   --band: #0d5eaf;            /* behind the header; white on it is 6.5:1 */
   /* Each guide's name is in its own page's colour. */
+  --intact: #6a3fb0;
   --sound: #2259b5;
   --noise: #0f766e;
   --dots: #c1121f;
@@ -26,6 +27,7 @@
     --control-border: #6c6c75;
     --link: #7db8f5;
     --band: #0b4f94;
+    --intact: #bfa3f5;
     --sound: #82b1f7;
     --noise: #2dd4bf;
     --dots: #ff6b78;
@@ -62,15 +64,17 @@ h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
 }
 .project p { max-width: 38rem; margin: 0.4rem 0 1rem; }
 .shot { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+.intact h3 a { color: var(--intact); }
 .sound h3 a { color: var(--sound); }
 .noise h3 a { color: var(--noise); }
 .dots h3 a { color: var(--dots); }
 
 .guides, .tools { display: grid; gap: 3rem 2.5rem; }
-@media (min-width: 60rem) {
-  /* Names, words and pictures each line up across the three. */
-  .guides { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, auto); row-gap: 0; }
+@media (min-width: 48rem) {
+  /* Two by two. Names, words and pictures each line up across a pair. */
+  .guides { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 0; }
   .guides .project { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-items: start; }
+  .guides .project:nth-child(n + 3) { margin-top: 3rem; }
 }
 @media (min-width: 48rem) {
   /* The mixer is tall and Oggrok is wide, so they sit side by side with the calculator under Oggrok. */
