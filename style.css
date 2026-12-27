@@ -14,6 +14,7 @@
   --sound: #2259b5;
   --noise: #0f766e;
   --dots: #c1121f;
+  --tone: #1b36e0;
   color-scheme: light dark;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--fg);
@@ -35,6 +36,7 @@
     --sound: #82b1f7;
     --noise: #2dd4bf;
     --dots: #ff6b78;
+    --tone: #9aa8ff;
   }
 }
 
@@ -74,6 +76,7 @@ h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
 .sound h3 a { color: var(--sound); }
 .noise h3 a { color: var(--noise); }
 .dots h3 a { color: var(--dots); }
+.tone h3 a { color: var(--tone); }
 
 .guides, .tools { display: grid; gap: 3rem 2.5rem; }
 @media (min-width: 48rem) {
@@ -83,11 +86,13 @@ h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
   .guides .project:nth-child(n + 3) { margin-top: 3rem; }
 }
 @media (min-width: 48rem) {
-  /* The mixer is tall and Oggrok is wide, so they sit side by side, each with a calculator below. */
-  .tools { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  /* Two stacks of different heights: three wide tools on the left, the tall mixer and a calculator on the right. */
+  .tools { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; }
+  .oggrok { grid-column: 1; grid-row: 1; }
+  .tone { grid-column: 1; grid-row: 2 / span 2; }
+  .percent { grid-column: 1; grid-row: 4; }
   .choir { grid-column: 2; grid-row: 1 / span 2; }
-  .percent { grid-column: 1; grid-row: 2 / span 2; }
-  .btu { grid-column: 2; grid-row: 3; }
+  .btu { grid-column: 2; grid-row: 3 / span 2; }
 }
 
 /* --- other people's work --- */
