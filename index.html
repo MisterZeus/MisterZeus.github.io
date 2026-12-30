@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://greeky.org/">
     <meta property="og:title" content="Greeky">
-    <meta property="og:description" content="Small, free tools and interactive guides that run in the browser: Pictures, Squeezed, Pictures, Intact, Sound, Squeezed, Sound, Nibbled, Sound, Intact, Quite OK Formats, Colour Dots, Helpful Noise, Oggrok, Tone Hills, Choir Practice Helper, BTU Calculator and Percentage Calculator.">
+    <meta property="og:description" content="Small, free tools and interactive guides that run in the browser: Pictures, Squeezed, Pictures, Intact, Sound, Squeezed, Sound, Nibbled, Sound, Intact, Quite OK Formats, Colour Dots, Helpful Noise, Tone Hills, Percentage Calculator, BTU Calculator, Choir Practice Helper and Oggrok.">
     <meta property="og:image" content="https://greeky.org/images/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -73,11 +73,11 @@
           <li>
             <a href="#tools">Tools</a>
             <ul>
-              <li><a href="#oggrok">Oggrok</a></li>
               <li><a href="#tone-hills">Tone Hills</a></li>
-              <li><a href="#choir-practice-helper">Choir Practice Helper</a></li>
-              <li><a href="#btu-calculator">BTU Calculator</a></li>
               <li><a href="#percentage-calculator">Percentage Calculator</a></li>
+              <li><a href="#btu-calculator">BTU Calculator</a></li>
+              <li><a href="#choir-practice-helper">Choir Practice Helper</a></li>
+              <li><a href="#oggrok">Oggrok</a></li>
             </ul>
           </li>
           <li>
@@ -234,16 +234,6 @@
           <h2 id="tools">Tools</h2>
         </div>
         <div class="tools">
-          <article class="project oggrok" id="oggrok">
-            <h3><a href="/Oggrok/">Oggrok</a></h3>
-            <p>
-              Opens up Ogg sound files, such as Opus and Vorbis, to show how they're
-              built: their structure, their pages and packets, and every byte.
-            </p>
-            <a href="/Oggrok/"><img class="shot" src="/images/oggrok.png"
-            width="660" height="408" loading="lazy"
-            alt="Oggrok with an Opus file open: the file list and structure tree on the left, a hex dump in the middle, and the file's summary on the right"></a>
-          </article>
           <article class="project tone" id="tone-hills">
             <h3><a href="/tone-hills/">Tone Hills</a></h3>
             <p>
@@ -259,15 +249,18 @@
               alt="Animation: glowing blue hills with white tips rise and fall on black as notes play, some tinted cyan or magenta, and leave wavy trails flowing downwards">
           </picture></a>
           </article>
-          <article class="project choir" id="choir-practice-helper">
-            <h3><a href="/choir-practice-helper/">Choir Practice Helper</a></h3>
+          <article class="project percent" id="percentage-calculator">
+            <h3><a href="/percentage-calculator/">Percentage Calculator</a></h3>
             <p>
-              Loads a recording of each voice in a choir piece, and lets you set the volume and
-              <abbr title="Left / Right balance">pan</abbr> of each one, so you can practise your part.
+              A fast, lightweight calculator for percentages and percentage change.
             </p>
-            <a href="/choir-practice-helper/"><img class="shot" src="/images/choir-practice-helper.png"
-            width="330" height="498"
-            alt="Choir Practice Helper playing a song: playback buttons, then a mute button, volume slider and hero button for each of four voices, with the alto at full volume and the others turned down"></a>
+            <a href="/percentage-calculator/"><picture>
+            <source media="(prefers-reduced-motion: reduce)"
+              srcset="/images/percentage-calculator-still.png">
+            <img class="shot" src="/images/percentage-calculator.webp"
+              width="390" height="246" loading="lazy"
+              alt="Animation: typing numbers into the Percentage Calculator fills in every question's answer, including a percentage change">
+          </picture></a>
           </article>
           <article class="project btu" id="btu-calculator">
             <h3><a href="/btu-calculator/">BTU Calculator</a></h3>
@@ -284,18 +277,25 @@
               alt="Animation: a cutaway room cools from orange to pale green as its glazing, walls and draughts are improved, and the heat it needs falls">
           </picture></a>
           </article>
-          <article class="project percent" id="percentage-calculator">
-            <h3><a href="/percentage-calculator/">Percentage Calculator</a></h3>
+          <article class="project choir" id="choir-practice-helper">
+            <h3><a href="/choir-practice-helper/">Choir Practice Helper</a></h3>
             <p>
-              A fast, lightweight calculator for percentages and percentage change.
+              Loads a recording of each voice in a choir piece, and lets you set the volume and
+              <abbr title="Left / Right balance">pan</abbr> of each one, so you can practise your part.
             </p>
-            <a href="/percentage-calculator/"><picture>
-            <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/percentage-calculator-still.png">
-            <img class="shot" src="/images/percentage-calculator.webp"
-              width="390" height="246" loading="lazy"
-              alt="Animation: typing numbers into the Percentage Calculator fills in every question's answer, including a percentage change">
-          </picture></a>
+            <a href="/choir-practice-helper/"><img class="shot" src="/images/choir-practice-helper.png"
+            width="330" height="498"
+            alt="Choir Practice Helper playing a song: playback buttons, then a mute button, volume slider and hero button for each of four voices, with the alto at full volume and the others turned down"></a>
+          </article>
+          <article class="project oggrok" id="oggrok">
+            <h3><a href="/Oggrok/">Oggrok</a></h3>
+            <p>
+              Opens up Ogg sound files, such as Opus and Vorbis, to show how they're
+              built: their structure, their pages and packets, and every byte.
+            </p>
+            <a href="/Oggrok/"><img class="shot" src="/images/oggrok.png"
+            width="660" height="408" loading="lazy"
+            alt="Oggrok with an Opus file open: the file list and structure tree on the left, a hex dump in the middle, and the file's summary on the right"></a>
           </article>
         </div>
       </section>

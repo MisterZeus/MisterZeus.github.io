@@ -104,13 +104,13 @@ h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
   .guides .project:nth-child(n + 3) { margin-top: 3rem; }
 }
 @media (min-width: 48rem) {
-  /* Two stacks of different heights: three wide tools on the left, the tall mixer and a calculator on the right. */
-  .tools { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; }
-  .oggrok { grid-column: 1; grid-row: 1; }
-  .tone { grid-column: 1; grid-row: 2 / span 2; }
-  .percent { grid-column: 1; grid-row: 4; }
-  .choir { grid-column: 2; grid-row: 1 / span 2; }
-  .btu { grid-column: 2; grid-row: 3 / span 2; }
+  /* Two stacks of different heights: three wide tools on the left, a calculator and the tall mixer on the right. */
+  .tools { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  .tone { grid-column: 1; grid-row: 1; }
+  .percent { grid-column: 1; grid-row: 2; }
+  .oggrok { grid-column: 1; grid-row: 3; }
+  .btu { grid-column: 2; grid-row: 1; }
+  .choir { grid-column: 2; grid-row: 2 / span 2; }
 }
 
 /* --- other people's work --- */
