@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://greeky.org/">
     <meta property="og:title" content="Greeky">
-    <meta property="og:description" content="Small, free tools and interactive guides that run in the browser: Pictures, Squeezed, Sound, Nibbled, Quite OK Formats, Sound, Intact, Sound, Squeezed, Helpful Noise, Colour Dots, Tone Hills, Oggrok, Choir Practice Helper, BTU Calculator and Percentage Calculator.">
+    <meta property="og:description" content="Small, free tools and interactive guides that run in the browser: Pictures, Squeezed, Pictures, Intact, Sound, Squeezed, Sound, Nibbled, Sound, Intact, Quite OK Formats, Colour Dots, Helpful Noise, Oggrok, Tone Hills, Choir Practice Helper, BTU Calculator and Percentage Calculator.">
     <meta property="og:image" content="https://greeky.org/images/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -49,27 +49,54 @@
       <div class="key"></div>
     </header>
     <main>
+      <nav class="contents" aria-labelledby="contents">
+        <h2 id="contents">Contents</h2>
+        <ul>
+          <li>
+            <a href="#guides">Picture and sound formats</a>
+            <ul>
+              <li><a href="#pictures-squeezed">Pictures, Squeezed</a> <span>JPEG</span></li>
+              <li><a href="#pictures-intact">Pictures, Intact</a> <span>PNG</span></li>
+              <li><a href="#sound-squeezed">Sound, Squeezed</a> <span>Opus</span></li>
+              <li><a href="#sound-nibbled">Sound, Nibbled</a> <span>ULC</span></li>
+              <li><a href="#sound-intact">Sound, Intact</a> <span>FLAC</span></li>
+              <li><a href="#quite-ok-formats">Quite OK Formats</a> <span>QOI and QOA</span></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#colour-and-noise">Colour and noise</a>
+            <ul>
+              <li><a href="#colour-dots">Colour Dots</a></li>
+              <li><a href="#helpful-noise">Helpful Noise</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#tools">Tools</a>
+            <ul>
+              <li><a href="#oggrok">Oggrok</a></li>
+              <li><a href="#tone-hills">Tone Hills</a></li>
+              <li><a href="#choir-practice-helper">Choir Practice Helper</a></li>
+              <li><a href="#btu-calculator">BTU Calculator</a></li>
+              <li><a href="#percentage-calculator">Percentage Calculator</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#mirrors">Mirrors of other people's good work</a>
+            <ul>
+              <li><a href="#bps">BPS File Format Specification</a></li>
+              <li><a href="#sql-to-er-diagram">SQL to ER Diagram</a></li>
+              <li><a href="#statistics-parser">Statistics Parser</a></li>
+              <li><a href="#webgraphviz">WebGraphviz</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
       <section aria-labelledby="guides">
         <div class="top">
-          <h2 id="guides">Interactive guides</h2>
+          <h2 id="guides">Picture and sound formats</h2>
         </div>
         <div class="guides">
-          <article class="project png">
-            <h3><a href="/pictures-intact/">Pictures, Intact</a></h3>
-            <p>
-              See how <abbr title="Portable Network Graphics: the usual format for screenshots and drawings">PNG</abbr>
-              makes pictures smaller without losing a thing. Watch it copy what it's seen before, find
-              what a cropped picture can give away, and look inside your own.
-            </p>
-            <a href="/pictures-intact/"><picture>
-            <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/pictures-intact-still.png">
-            <img class="shot" src="/images/pictures-intact.webp"
-              width="332" height="248" loading="lazy"
-              alt="Animation: a drawn landscape with a house and a sun arrives from the top down, behind a moving grey band with coloured dots, until it's all there">
-          </picture></a>
-          </article>
-          <article class="project pictures">
+          <article class="project pictures" id="pictures-squeezed">
             <h3><a href="/pictures-squeezed/">Pictures, Squeezed</a></h3>
             <p>
               How <abbr title="The usual format for photos, by the Joint Photographic Experts Group">JPEG</abbr>
@@ -84,53 +111,22 @@
               alt="Animation: a photo of a cat on an orange sofa starts as big flat squares, and gets sharper as more patterns are added, until all 64 are there">
           </picture></a>
           </article>
-          <article class="project nibbled">
-            <h3><a href="/sound-nibbled/">Sound, Nibbled</a></h3>
+          <article class="project png" id="pictures-intact">
+            <h3><a href="/pictures-intact/">Pictures, Intact</a></h3>
             <p>
-              <abbr title="Ultra-Low-Complexity codec: a sound format light enough for a Game Boy Advance to play">ULC</abbr>
-              is a sound format so simple you can read it by hand, four bits at a time. Change real
-              codes and hear the result, damage a file, and take a blind listening test against Opus and MP3.
+              See how <abbr title="Portable Network Graphics: the usual format for screenshots and drawings">PNG</abbr>
+              makes pictures smaller without losing a thing. Watch it copy what it's seen before, find
+              what a cropped picture can give away, and look inside your own.
             </p>
-            <a href="/sound-nibbled/"><picture>
+            <a href="/pictures-intact/"><picture>
             <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/sound-nibbled-still.png">
-            <img class="shot" src="/images/sound-nibbled.webp"
+              srcset="/images/pictures-intact-still.png">
+            <img class="shot" src="/images/pictures-intact.webp"
               width="332" height="248" loading="lazy"
-              alt="Animation: a highlight steps along rows of coloured codes such as 8001, D and F8, and each one fills in another part of a chart of the sound">
+              alt="Animation: a drawn landscape with a house and a sun arrives from the top down, behind a moving grey band with coloured dots, until it's all there">
           </picture></a>
           </article>
-          <article class="project quite">
-            <h3><a href="/quite-ok-formats/">Quite OK Formats</a></h3>
-            <p>
-              Two file formats whose rules each fit on one page:
-              <abbr title="Quite OK Image Format: it makes pictures smaller and loses nothing">QOI</abbr> for pictures and
-              <abbr title="Quite OK Audio Format: it makes sounds five times smaller and loses a little">QOA</abbr> for sound.
-              Step through real files byte by byte, damage them, and convert your own.
-            </p>
-            <a href="/quite-ok-formats/"><picture>
-            <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/quite-ok-formats-still.png">
-            <img class="shot" src="/images/quite-ok-formats.webp"
-              width="332" height="248" loading="lazy"
-              alt="Animation: a little landscape arrives pixel by pixel, each flashing the colour of the trick that stored it, while counters show 3,600 bytes of pixels fitting in a 437-byte QOI file">
-          </picture></a>
-          </article>
-          <article class="project intact">
-            <h3><a href="/sound-intact/">Sound, Intact</a></h3>
-            <p>
-              How <abbr title="Free Lossless Audio Codec: a free format that makes sound files smaller and loses nothing">FLAC</abbr>
-              makes sound files smaller without changing a single number. Squeeze music, a voice or a
-              sound of your own, get every sample back, and see how it compares with ZIP, Opus and its rivals.
-            </p>
-            <a href="/sound-intact/"><picture>
-            <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/sound-intact-still.png">
-            <img class="shot" src="/images/sound-intact.webp"
-              width="332" height="248" loading="lazy"
-              alt="Animation: a purple sound wave of 706 kB squeezes in to a 393 kB FLAC file, then opens out again exactly over the faint copy it left behind, with not one sample changed">
-          </picture></a>
-          </article>
-          <article class="project sound">
+          <article class="project sound" id="sound-squeezed">
             <h3><a href="/sound-squeezed/">Sound, Squeezed</a></h3>
             <p>
               Follow a sound through
@@ -146,23 +142,60 @@
               alt="Animation: as the bitrate slides down, a blue wave loses the fine wiggles of the grey original behind it, and the bar showing its size shrinks to almost nothing">
           </picture></a>
           </article>
-          <article class="project noise">
-            <h3><a href="/helpful-noise/">Helpful Noise</a></h3>
+          <article class="project nibbled" id="sound-nibbled">
+            <h3><a href="/sound-nibbled/">Sound, Nibbled</a></h3>
             <p>
-              How a little noise rescues detail that rounding destroys, which is called
-              <abbr title="Adding noise on purpose before rounding, so that detail survives as an average">dithering</abbr>.
-              Try it on photos and sound, take a blind listening test, and see it help a
-              thermometer, a laser gyroscope and sticky gears.
+              <abbr title="Ultra-Low-Complexity codec: a sound format light enough for a Game Boy Advance to play">ULC</abbr>
+              is a sound format so simple you can read it by hand, four bits at a time. Change real
+              codes and hear the result, damage a file, and take a blind listening test against Opus and MP3.
             </p>
-            <a href="/helpful-noise/"><picture>
+            <a href="/sound-nibbled/"><picture>
             <source media="(prefers-reduced-motion: reduce)"
-              srcset="/images/helpful-noise-still.png">
-            <img class="shot" src="/images/helpful-noise.webp"
+              srcset="/images/sound-nibbled-still.png">
+            <img class="shot" src="/images/sound-nibbled.webp"
               width="332" height="248" loading="lazy"
-              alt="Animation: a divider slides across a photo of a fox in pure black and white. On one side it is harsh blotches; on the other, fine dots bring back the fur and shading">
+              alt="Animation: a highlight steps along rows of coloured codes such as 8001, D and F8, and each one fills in another part of a chart of the sound">
           </picture></a>
           </article>
-          <article class="project dots">
+          <article class="project intact" id="sound-intact">
+            <h3><a href="/sound-intact/">Sound, Intact</a></h3>
+            <p>
+              How <abbr title="Free Lossless Audio Codec: a free format that makes sound files smaller and loses nothing">FLAC</abbr>
+              makes sound files smaller without changing a single number. Squeeze music, a voice or a
+              sound of your own, get every sample back, and see how it compares with ZIP, Opus and its rivals.
+            </p>
+            <a href="/sound-intact/"><picture>
+            <source media="(prefers-reduced-motion: reduce)"
+              srcset="/images/sound-intact-still.png">
+            <img class="shot" src="/images/sound-intact.webp"
+              width="332" height="248" loading="lazy"
+              alt="Animation: a purple sound wave of 706 kB squeezes in to a 393 kB FLAC file, then opens out again exactly over the faint copy it left behind, with not one sample changed">
+          </picture></a>
+          </article>
+          <article class="project quite" id="quite-ok-formats">
+            <h3><a href="/quite-ok-formats/">Quite OK Formats</a></h3>
+            <p>
+              Two file formats whose rules each fit on one page:
+              <abbr title="Quite OK Image Format: it makes pictures smaller and loses nothing">QOI</abbr> for pictures and
+              <abbr title="Quite OK Audio Format: it makes sounds five times smaller and loses a little">QOA</abbr> for sound.
+              Step through real files byte by byte, damage them, and convert your own.
+            </p>
+            <a href="/quite-ok-formats/"><picture>
+            <source media="(prefers-reduced-motion: reduce)"
+              srcset="/images/quite-ok-formats-still.png">
+            <img class="shot" src="/images/quite-ok-formats.webp"
+              width="332" height="248" loading="lazy"
+              alt="Animation: a little landscape arrives pixel by pixel, each flashing the colour of the trick that stored it, while counters show 3,600 bytes of pixels fitting in a 437-byte QOI file">
+          </picture></a>
+          </article>
+        </div>
+      </section>
+      <section aria-labelledby="colour-and-noise">
+        <div class="top">
+          <h2 id="colour-and-noise">Colour and noise</h2>
+        </div>
+        <div class="guides">
+          <article class="project dots" id="colour-dots">
             <h3><a href="/colour-dots/">Colour Dots</a></h3>
             <p>
               Drag sliders to grow and shrink grids of coloured dots, and see how they blend
@@ -178,6 +211,22 @@
               alt="Animation: red, green and blue dots on black grow and shrink as their size sliders move">
           </picture></a>
           </article>
+          <article class="project noise" id="helpful-noise">
+            <h3><a href="/helpful-noise/">Helpful Noise</a></h3>
+            <p>
+              How a little noise rescues detail that rounding destroys, which is called
+              <abbr title="Adding noise on purpose before rounding, so that detail survives as an average">dithering</abbr>.
+              Try it on photos and sound, take a blind listening test, and see it help a
+              thermometer, a laser gyroscope and sticky gears.
+            </p>
+            <a href="/helpful-noise/"><picture>
+            <source media="(prefers-reduced-motion: reduce)"
+              srcset="/images/helpful-noise-still.png">
+            <img class="shot" src="/images/helpful-noise.webp"
+              width="332" height="248" loading="lazy"
+              alt="Animation: a divider slides across a photo of a fox in pure black and white. On one side it is harsh blotches; on the other, fine dots bring back the fur and shading">
+          </picture></a>
+          </article>
         </div>
       </section>
       <section aria-labelledby="tools">
@@ -185,7 +234,7 @@
           <h2 id="tools">Tools</h2>
         </div>
         <div class="tools">
-          <article class="project oggrok">
+          <article class="project oggrok" id="oggrok">
             <h3><a href="/Oggrok/">Oggrok</a></h3>
             <p>
               Opens up Ogg sound files, such as Opus and Vorbis, to show how they're
@@ -195,7 +244,7 @@
             width="660" height="408" loading="lazy"
             alt="Oggrok with an Opus file open: the file list and structure tree on the left, a hex dump in the middle, and the file's summary on the right"></a>
           </article>
-          <article class="project tone">
+          <article class="project tone" id="tone-hills">
             <h3><a href="/tone-hills/">Tone Hills</a></h3>
             <p>
               See sound as you hear it. Play a song or sing into the microphone, and watch the
@@ -210,7 +259,7 @@
               alt="Animation: glowing blue hills with white tips rise and fall on black as notes play, some tinted cyan or magenta, and leave wavy trails flowing downwards">
           </picture></a>
           </article>
-          <article class="project choir">
+          <article class="project choir" id="choir-practice-helper">
             <h3><a href="/choir-practice-helper/">Choir Practice Helper</a></h3>
             <p>
               Loads a recording of each voice in a choir piece, and lets you set the volume and
@@ -220,7 +269,7 @@
             width="330" height="498"
             alt="Choir Practice Helper playing a song: playback buttons, then a mute button, volume slider and hero button for each of four voices, with the alto at full volume and the others turned down"></a>
           </article>
-          <article class="project btu">
+          <article class="project btu" id="btu-calculator">
             <h3><a href="/btu-calculator/">BTU Calculator</a></h3>
             <p>
               How much heating or cooling a room in a UK home needs, in
@@ -235,7 +284,7 @@
               alt="Animation: a cutaway room cools from orange to pale green as its glazing, walls and draughts are improved, and the heat it needs falls">
           </picture></a>
           </article>
-          <article class="project percent">
+          <article class="project percent" id="percentage-calculator">
             <h3><a href="/percentage-calculator/">Percentage Calculator</a></h3>
             <p>
               A fast, lightweight calculator for percentages and percentage change.
@@ -255,25 +304,25 @@
           <h2 id="mirrors">Mirrors of other people's good work</h2>
         </div>
         <div class="mirrors">
-          <div>
+          <div id="bps">
             <h3><a href="/bps-file-format-specification.html">BPS File Format Specification</a></h3>
             <p>
               A specification of the BPS patch file format, by
               <a href="https://en.wikipedia.org/wiki/Near_(programmer)">byuu</a>.
             </p>
           </div>
-          <div>
+          <div id="sql-to-er-diagram">
             <h3><a href="/sqltoerdiagram/">SQL to ER Diagram</a></h3>
             <p>Generates ER diagrams from SQL schemas.</p>
           </div>
-          <div>
+          <div id="statistics-parser">
             <h3><a href="/StatisticsParser/">Statistics Parser</a></h3>
             <p>
               Makes SQL Server's Statistics IO and Statistics Time output easy to
               read. Paste it in, press Parse, and it's formatted and totalled.
             </p>
           </div>
-          <div>
+          <div id="webgraphviz">
             <h3><a href="/webgraphviz/">WebGraphviz</a></h3>
             <p>
               Turns <a href="https://graphviz.org/">Graphviz</a> source (DOT) into

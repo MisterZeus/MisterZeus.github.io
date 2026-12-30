@@ -63,6 +63,18 @@ h1 { margin: 0; font-size: clamp(3.4rem, 15.5vw, 9rem); font-weight: 800; letter
   @keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 }
 
+/* --- contents --- */
+.contents { padding-top: clamp(2rem, 5vw, 3rem); }
+.contents ul { margin: 0; padding: 0; list-style: none; }
+.contents > ul { margin-top: 1rem; }
+.contents > ul > li { break-inside: avoid; padding-bottom: 1.25rem; }
+.contents > ul > li > a { font-weight: 700; }
+.contents a { display: inline-block; padding-block: 0.15rem; }
+.contents span { margin-left: 0.35rem; font-size: 0.9rem; color: var(--muted); }
+@media (min-width: 48rem) { .contents > ul { columns: 2; column-gap: 2.5rem; } }
+/* A little room above whatever a contents link jumps to. */
+[id] { scroll-margin-top: 1.25rem; }
+
 /* --- projects --- */
 main > section { padding-top: clamp(2.5rem, 6vw, 4rem); }
 h2 { margin: 0; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
