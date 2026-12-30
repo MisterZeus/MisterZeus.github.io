@@ -8,6 +8,7 @@
   --link: #0d5eaf;            /* 6.3:1 on --bg */
   --band: #0d5eaf;            /* behind the header; white on it is 6.5:1 */
   /* Each guide's name is in its own page's colour. */
+  --png: #a8410f;
   --nibbled: #9c1f72;
   --pictures: #b0246b;
   --quite: #855400;
@@ -31,6 +32,7 @@
     --control-border: #6c6c75;
     --link: #7db8f5;
     --band: #0b4f94;
+    --png: #f5a47c;
     --nibbled: #f59ad3;
     --pictures: #f59cc3;
     --quite: #ebb95e;
@@ -72,6 +74,7 @@ h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
 }
 .project p { max-width: 38rem; margin: 0.4rem 0 1rem; }
 .shot { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+.png h3 a { color: var(--png); }
 .nibbled h3 a { color: var(--nibbled); }
 .pictures h3 a { color: var(--pictures); }
 .quite h3 a { color: var(--quite); }
