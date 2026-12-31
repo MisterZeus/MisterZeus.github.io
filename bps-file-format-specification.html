@@ -4,6 +4,7 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>BPS File Format Specification</title>
+	<meta name="description" content="The specification of the BPS patch file format by byuu, with C++ examples of its number encoding and commands.">
 	<style>
 /* Style licensed under CC0 1.0 (public domain) license. */
 body {
@@ -39,6 +40,7 @@ overflow-x: auto;
 		crossorigin="anonymous"></script>
 </head>
 <body>
+<main>
 	<h1 id="bps-file-format-specification">BPS File Format Specification</h1>
 	<p>
 		<em>by byuu. Public domain.</em> https://byuu.org/</p>
@@ -254,5 +256,6 @@ uint32 patch-checksum</code>
 			The idea was to keep the file format simple, so cryptographically secure hashes were not used here.
 			If security is a grave concern, SHA256 or better hashes can be stored in the manifest data.
 			Otherwise, beat is not the right file format for such uses.</p>
+	</main>
 	</body>
 </html>
