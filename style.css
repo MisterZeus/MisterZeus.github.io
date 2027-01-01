@@ -12,6 +12,7 @@
   --nibbled: #9c1f72;
   --pictures: #b0246b;
   --quite: #855400;
+  --motion: #b91c1c;
   --intact: #6a3fb0;
   --sound: #2259b5;
   --noise: #0f766e;
@@ -36,6 +37,7 @@
     --nibbled: #f59ad3;
     --pictures: #f59cc3;
     --quite: #ebb95e;
+    --motion: #ff9f96;
     --intact: #bfa3f5;
     --sound: #82b1f7;
     --noise: #2dd4bf;
@@ -90,6 +92,7 @@ h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
 .nibbled h3 a { color: var(--nibbled); }
 .pictures h3 a { color: var(--pictures); }
 .quite h3 a { color: var(--quite); }
+.motion h3 a { color: var(--motion); }
 .intact h3 a { color: var(--intact); }
 .sound h3 a { color: var(--sound); }
 .noise h3 a { color: var(--noise); }

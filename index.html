@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://greeky.org/">
     <meta property="og:title" content="Greeky">
-    <meta property="og:description" content="Small, free tools and interactive guides that run in the browser: Pictures, Squeezed, Pictures, Intact, Sound, Squeezed, Sound, Nibbled, Sound, Intact, Quite OK Formats, Colour Dots, Helpful Noise, Tone Hills, Percentage Calculator, BTU Calculator, Choir Practice Helper and Oggrok.">
+    <meta property="og:description" content="Small, free tools and interactive guides that run in the browser: Pictures, Squeezed, Pictures, Intact, Sound, Squeezed, Sound, Nibbled, Sound, Intact, Quite OK Formats, Motion, Squeezed, Colour Dots, Helpful Noise, Tone Hills, Percentage Calculator, BTU Calculator, Choir Practice Helper and Oggrok.">
     <meta property="og:image" content="https://greeky.org/images/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -53,7 +53,7 @@
         <h2 id="contents">Contents</h2>
         <ul>
           <li>
-            <a href="#guides">Picture and sound formats</a>
+            <a href="#guides">Picture, sound and video formats</a>
             <ul>
               <li><a href="#pictures-squeezed">Pictures, Squeezed</a> <span>JPEG</span></li>
               <li><a href="#pictures-intact">Pictures, Intact</a> <span>PNG</span></li>
@@ -61,6 +61,7 @@
               <li><a href="#sound-nibbled">Sound, Nibbled</a> <span>ULC</span></li>
               <li><a href="#sound-intact">Sound, Intact</a> <span>FLAC</span></li>
               <li><a href="#quite-ok-formats">Quite OK Formats</a> <span>QOI and QOA</span></li>
+              <li><a href="#motion-squeezed">Motion, Squeezed</a> <span>VP8</span></li>
             </ul>
           </li>
           <li>
@@ -93,7 +94,7 @@
       </nav>
       <section aria-labelledby="guides">
         <div class="top">
-          <h2 id="guides">Picture and sound formats</h2>
+          <h2 id="guides">Picture, sound and video formats</h2>
         </div>
         <div class="guides">
           <article class="project pictures" id="pictures-squeezed">
@@ -186,6 +187,21 @@
             <img class="shot" src="/images/quite-ok-formats.webp"
               width="332" height="248" loading="lazy"
               alt="Animation: a little landscape arrives pixel by pixel, each flashing the colour of the trick that stored it, while counters show 3,600 bytes of pixels fitting in a 437-byte QOI file">
+          </picture></a>
+          </article>
+          <article class="project motion" id="motion-squeezed">
+            <h3><a href="/motion-squeezed/">Motion, Squeezed</a></h3>
+            <p>
+              How <abbr title="A free video format, by On2 and then Google, that every modern browser can play">VP8</abbr>
+              makes video a hundred times smaller, by sending one picture and then only what changed. Follow the
+              arrows, see what's left over, and lose a picture to smear one scene into another.
+            </p>
+            <a href="/motion-squeezed/"><picture>
+            <source media="(prefers-reduced-motion: reduce)"
+              srcset="/images/motion-squeezed-still.png">
+            <img class="shot" src="/images/motion-squeezed.webp"
+              width="332" height="248" loading="lazy"
+              alt="Animation: a striped balloon and some clouds drift over green hills. Only the squares around them are outlined, about 50 of 300, as the rest stay the same">
           </picture></a>
           </article>
         </div>
